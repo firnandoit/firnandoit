@@ -1,7 +1,7 @@
-<h1 align="center">👋 Ngoding Dulu, Jagonya Belakangan!</h1>
+<h1 align="center">👋 emmmmmm!</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,8&height=150&section=header&text=Engineer%20🚀%20|%20Content%20Creator%20🎥%20|%20Tech%20Enthusiast%20💡&fontSize=20&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,8&height=150&section=header&text=Full-Stack%20Developer%20💻%20|%20Tech%20Enthusiast%20💡&fontSize=20&fontColor=ffffff" />
 </p>
 
 <!-- Bagian Statistik / Animasi Hewan/Penguin -->
