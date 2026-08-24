@@ -1,7 +1,16 @@
 <h1 align="center">👋 emmmmmm!</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,8&height=150&section=header&text=Full-Stack%20Developer%20💻%20|%20Software%20Engineer%20🚀|%20Tech%20Enthusiast%20💡&fontSize=20&fontColor=ffffff" />
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack%20Web%20Developer;Laravel%20%26%20CodeIgniter%20Enthusiast;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=500&height=45&color=36BCF7&vCenter=true&pause=1000&size=22" />
+  </a>
+</p>
+
+<!-- Bagian Ikon Media Sosial / LinkedIn -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/prastrya-yogi-firnando-a27568270/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>
 </p>
 
 <!-- Bagian Statistik / Animasi Hewan/Penguin -->
