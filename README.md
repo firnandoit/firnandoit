@@ -1,6 +1,13 @@
-<h1 align="center">👋 emmmmmm!</h1>
+<p align="center">
+  <a href="https://github.com/firnandoit">
+    <img src="https://github.com/firnandoit.png" width="100" height="100" alt="Firnando" style="border-radius: 50%;" />
+  </a>
+</p>
+
+<h1 align="center">Firnando</h1>
 
 <p align="center">
+  <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack%20Web%20Developer;Laravel%20%26%20CodeIgniter%20Enthusiast;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=500&height=45&color=36BCF7&vCenter=true&pause=1000&size=22" />
   </a>
