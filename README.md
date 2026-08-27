@@ -1,24 +1,18 @@
-<p align="center">
-  <a href="https://github.com/firnandoit">
-    <img src="https://github.com/firnandoit.png" width="100" height="100" alt="Firnando" style="border-radius: 50%;" />
-  </a>
-</p>
-
-<h1 align="center">Firnando</h1>
+<h1 align="center">Firnando!</h1>
 
 <p align="center">
   <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack%20Web%20Developer;Laravel%20%26%20CodeIgniter%20Enthusiast;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=500&height=45&color=36BCF7&vCenter=true&pause=1000&size=22" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack%20Web%20Developer;Laravel%20%26%20CodeIgniter%20Enthusiast;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=500&height=45&color=ff4d4d&vCenter=true&pause=1000&size=22" />
   </a>
 </p>
 
-<!-- Bagian Ikon Media Sosial / LinkedIn -->
+<!-- Bagian Icon Sosmed (Opsional, tinggal sesuaikan linknya) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/prastrya-yogi-firnando-a27568270/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
+  <a href="https://linkedin.com/in/prastrya-yogi-firnando-a27568270/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
+  <a href="https://instagram.com/firnandoiit/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
 </p>
+
 
 <!-- Bagian Statistik / Animasi Hewan/Penguin -->
 <p align="center">
